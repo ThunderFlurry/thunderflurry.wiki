@@ -4,7 +4,7 @@
   * [#ThunderFlurry](https://gitter.im/thunderflurry/thunderflurry) on Gitter — Watch announcements, share ideas and feedback
   * [GitHub issues](https://github.com/thunderflurry/thunderflurry/issues), or [Scrum board](https://waffle.io/thunderflurry/thunderflurry) — File issues, send feature requests
   * [Slack](https://thunderflurry.slack.com) — Open hours! Exchange ideas or join a committee. [Open invites](https://thunderflurry.signup.team) are available.
-  * [@thunder_flurry](https://twitter.com/thunder_flurry)
+  * [@thunder_flurry](https://twitter.com/thunder_flurry) - Watch announcements and give feedback
   * [@victoriafrench](https://twitter.com/victoriafrench) or [Skype](http://hatscripts.com/addskype?victoriafrench) — Private consulting
 
 ### License
