@@ -22,7 +22,7 @@
 │   │   │   ├── /routes/        # Api controllers along with the routing information
 │   │   │   ├── /config.js      # Global application settings
 │   │   │   └── /routes.js      # Universal (isomorphic) application routes
-│   │   ├── /tenant/            # The source code of the tenant server
+│   │   ├── /app/               # The source code of the app server
 │   │   │   |── /actions/       # Action creators that allow to trigger a dispatch to stores
 │   │   │   ├── /components/    # React components
 │   │   │   ├── /constants/     # Constants (action types etc.)
