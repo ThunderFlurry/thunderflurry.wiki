@@ -1,3 +1,10 @@
+> This document is currently under construction and is being used for the development
+> of the multi-tenant architecture of ThunderFlurry. This information is subject to
+> frequent changes during this development cycle.
+>
+> Guidance and opinions on the development of this feature are welcome. Please visit our
+> [readme](https://github.com/thunderflurry/thunderflurry) on how to join the steering committees.
+
 ### Directory Layout
 
 ```
