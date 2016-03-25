@@ -14,5 +14,7 @@ license found in the [LICENSE.md](https://github.com/thunderflurry/thunderflurry
 file. The documentation for the project is licensed under the
 [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/) license.
 
+Cinecove Digital is a subsidiary of Cinecove, Inc.
+
 ---
 Made with ♥ by Victoria French ([@victoriafrench](https://twitter.com/victoriafrench)) and [contributors](https://github.com/thunderflurry/thunderflurry/graphs/contributors)
