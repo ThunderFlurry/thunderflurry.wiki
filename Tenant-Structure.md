@@ -10,8 +10,30 @@
 ### Tenant Middleware
 The tenant middleware connects `Express` to corresponding `Routes` based on the `tenant mode` the server is executing under. The `tenant mode` defaults to `single` and pulls the value from the master ThunderFlurry database. The server must be restarted to change modes.
 
+#### Mode: none
+Used by private, single tenant installations
+
+> `SHOULD` - The server should support this, but it may be removed from the specification.
+
+```
+.
+├── /images/                     # Images directory
+├── /scripts/                    # Javascript directory
+├── /css/                        # Stylesheets directory
+├── /api/                        # Api directory
+│   └── /:production/            # Studio tenant production api access point
+├── /studio/                     # Studio tenant directory
+│   ├── /images/                 # Studio images directory
+│   ├── /scripts/                # Studio javascript directory
+│   ├── /css/                    # Studio stylesheets directory
+│   └── /                        # Studio application access point
+└── /                            # Main server access point
+```
+
 #### Mode: single
 Used by development and single tenant installations
+
+> `MUST` - The server must support this specification.
 
 ```
 .
@@ -33,6 +55,8 @@ Used by development and single tenant installations
 #### Mode: multi
 Used by multi-tenant servers and relies on domain names
 
+> `MUST` - The server must support this specification.
+
 ```
 foo.com
 ├── /images/                     # Images directory
@@ -53,6 +77,8 @@ foo.com
 #### Mode: multiapi
 Used by multi-tenant servers, seperating the api, and relies on domain names
 
+> `MUST` - The server must support this specification.
+
 ```
 foo.com
 ├── /images/                     # Images directory
@@ -72,4 +98,3 @@ api.foo.com
 │       └── /:production/        # Studio tenant production api access point
 └── /                            # redirects to root (foo.com)
 ```
-
