@@ -7,6 +7,8 @@
 
 ### Directory Layout
 
+> `v0.0.4` - This specification is current with build 0.0.4.
+
 ```
 .
 ├── /build/                     # The folder for compiled output
